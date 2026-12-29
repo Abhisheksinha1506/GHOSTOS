@@ -17,6 +17,9 @@ through a live AI agent powered by **Groq** and **OpenRouter** — that can sear
 
 ---
 
+
+![GHOSTOS Architecture](docs/architecture.svg)
+
 ## What makes GHOST/OS special?
 
 1. **A True ReAct Agent**: GHOST/OS isn't a simple chatbot. It implements the Reasoning + Acting (ReAct) pattern locally in the browser. It thinks before it acts, loops recursively, and can execute multiple tools independently in parallel to fulfill complex goals without any human intervention between steps.
