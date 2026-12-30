@@ -15,31 +15,6 @@ Groq & OpenRouter API Edition
 It looks and feels like a real retro Unix terminal, but routes every command
 through a live AI agent powered by **Groq** and **OpenRouter** — that can search the web, manage persistent notes, execute JavaScript securely via sandboxes, and iterate across multiple steps to complete complex tasks.
 
-
-![GHOSTOS Architecture](docs/architecture.svg)
-
-<details>
-<summary>Technical Architecture &amp; Audit Flowchart (Mermaid)</summary>
-
-```mermaid
-flowchart TB
-    subgraph Entry["1. Entry & Interface (HTML/JavaScript)"]
-        UI["package.json, server.js"]
-    end
-    subgraph Core["2. Audited Code Modules"]
-        Logic["loadEnv, getHtmlWithEnv"]
-    end
-    subgraph Data["3. State, Assets & Integrations"]
-        Store["dotenv, node-fetch"]
-        Audit["[AUDIT] No automated test suite detected"]
-    end
-    UI -->|"Invokes / Events"| Logic
-    Logic -->|"Reads / Writes"| Store
-    Logic -.->|"Audit Finding"| Audit
-```
-
-</details>
-
 ---
 ## What makes GHOST/OS special?
 
